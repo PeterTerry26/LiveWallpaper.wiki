@@ -10,7 +10,7 @@ Remove the battery if you are going to work exclusively on AC power for an exten
 
 ## Don’t drain the power
 
-Newer laptop models now shut down before their power battery source completely drains. This new design feature prevents users from straining and weakening the battery, which occurs when every drop of juice is squeezed out of the power source. If this happens frequently, the lifespan of the battery will be shortened considerably.
+Newer laptop models now shut down before their power battery source completely drains. This new design feature prevents users from straining and weakening the battery with apps like [live wallpapers app iphone xs](https://apps.apple.com/us/app/live-wallpapers-hd-for-iphone/id1447348465), which occurs when every drop of juice is squeezed out of the power source. If this happens frequently, the lifespan of the battery will be shortened considerably.
 
 ## Reduce PC screen brightness
 
